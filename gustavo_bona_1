@@ -4,14 +4,14 @@ using namespace std;
 
 int cont = 0;
 
-//Função f(x)
+//FunÃ§Ã£o f(x)
 
 float funcao (float x)
 {
     return pow(x, 3) - 9 * x + 3;
 }
 
-//Função média
+//FunÃ§Ã£o mÃ©dia
 
 float media(float a, float b, float precisao)
 {
@@ -43,7 +43,7 @@ float media(float a, float b, float precisao)
     return m;
 }
 
-//Função Main
+//FunÃ§Ã£o Main
 
 int main()
 {
@@ -52,7 +52,7 @@ int main()
     cout << "Digite a e b: ";
     cin >> a >> b;
 
-    cout << "Digite a precisão (entre 0 e 1): ";
+    cout << "Digite a precisÃ£o (entre 0 e 1): ";
     cin >> precisao;
 
     if (funcao(a) * funcao(b) >= 0)
